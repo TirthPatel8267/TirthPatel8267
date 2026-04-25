@@ -14,7 +14,6 @@
 ## 🧠 About Me
 - 🎓 B.Tech ICT @ Adani University (2023–2027)
 - 💻 Skilled in **Web Development, Backend Systems & Data Analytics**
-- 🌱 Currently learning **Machine Learning & Advanced Data Science**
 - 🚀 Building real-world impactful solutions (E-Waste Management, Smart Platforms)
 - 🤝 Open to **Internships, Hackathons & Collaborations**
 
@@ -74,17 +73,6 @@
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical" />
-</p>
-
----
 
 ## 📫 Connect With Me
 
