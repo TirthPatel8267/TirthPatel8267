@@ -187,14 +187,15 @@ Modern responsive portfolio built using React and Tailwind CSS.
 </p>
 
 ---
-
-# 📈 GitHub Statistics
+## 📈 GitHub Stats
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TirthPatel8267&show_icons=true&theme=tokyonight&count_private=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=TirthPatel8267&show_icons=true&theme=github_dark&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirthPatel8267&layout=compact&theme=tokyonight"/>
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirthPatel8267&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
@@ -204,7 +205,7 @@ Modern responsive portfolio built using React and Tailwind CSS.
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=TirthPatel8267&theme=tokyonight&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=TirthPatel8267&theme=tokyonight"/>
 
 </p>
 
