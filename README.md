@@ -105,29 +105,12 @@ https://github.com/TirthPatel8267/DataCo-Supply-Chain-Analytics
 
 ---
 
-## 🤖 NIFTY Options Trading Algorithm
-
-**Tech Stack**
-
-- Python
-- Dhan API
-- WebSocket
-- Streamlit
-- VWAP Strategy
-
-### Features
-
-- Paper Trading
-- Live Market Data
-- VWAP Breakout Strategy
-- Risk Management
-- Trading Dashboard
-
----
-
 ## ♻️ E-Waste Management System
 
 A sustainable platform focused on responsible electronic waste collection and recycling.
+
+🔗 Repository:
+https://github.com/TirthPatel8267/ewaste-management-system
 
 ---
 
@@ -148,6 +131,8 @@ Restaurant & Game Zone Management Platform
 
 Modern responsive portfolio built using React and Tailwind CSS.
 
+🔗 Repository:
+https://github.com/TirthPatel8267/Personal-Portfolio-Website
 ---
 
 # 📜 Certifications
@@ -185,33 +170,6 @@ Modern responsive portfolio built using React and Tailwind CSS.
 <a href="https://github.com/TirthPatel8267">🐙 GitHub</a>
 
 </p>
-
----
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=TirthPatel8267&show_icons=true&theme=github_dark&hide_border=true" />
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirthPatel8267&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=TirthPatel8267&theme=tokyonight"/>
-
-</p>
-
----
-
-<h3 align="center">
 
 ⭐ "Building scalable software and transforming data into meaningful insights."
 
