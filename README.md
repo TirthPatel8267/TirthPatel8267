@@ -1,87 +1,208 @@
 <h1 align="center">Hi 👋, I'm Tirth Patel</h1>
-<h3 align="center">🚀 Full Stack Developer | 📊 Data Analytics Enthusiast | 🤖 AI Learner</h3>
+
+<h3 align="center">
+🚀 Full Stack Developer | 📊 Data Analytics Enthusiast | 🤖 AI & ML Learner
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;Data+Analytics+Enthusiast;AI+%26+ML+Learner;Building+Real+World+Projects&center=true&width=600&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;Data+Analytics+Intern;Power+BI+Developer;SQL+%7C+Python+%7C+PostgreSQL;Building+Real+World+Projects&center=true&width=700&height=50">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TirthPatel8267&color=blue/>
+  <img src="https://komarev.com/ghpvc/?username=TirthPatel8267&color=blue" />
 </p>
 
 ---
 
-## 🧠 About Me
-- 🎓 B.Tech ICT @ Adani University (2023–2027)
-- 💻 Skilled in **Web Development, Backend Systems & Data Analytics**
-- 🚀 Building real-world impactful solutions (E-Waste Management, Smart Platforms)
-- 🤝 Open to **Internships, Hackathons & Collaborations**
+# 👨‍💻 About Me
+
+🎓 B.Tech in Information & Communication Technology (ICT)  
+🏫 Adani University (2023–2027)
+
+I'm passionate about solving real-world problems through software development and data analytics.
+
+Currently focusing on:
+
+- 📊 Data Analytics
+- 📈 Power BI Dashboard Development
+- 🗄 SQL & PostgreSQL
+- 🐍 Python for Data Analysis
+- 🌐 Full Stack Web Development
+- 🤖 AI Applications
 
 ---
 
-## ⚡ Tech Stack
+# 🚀 Tech Stack
 
-### 💻 Programming Languages
+## 💻 Programming Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,sql" />
-</p>
-
-### 🌐 Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php" />
-</p>
-
-### 🗄️ Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,postman,vscode" />
-</p>
-
-### 📊 Data & Analytics
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://img.shields.io/badge/PowerBI-yellow?style=for-the-badge&logo=powerbi" />
-  <img src="https://img.shields.io/badge/Excel-green?style=for-the-badge&logo=microsoft-excel" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,sql" />
 </p>
 
 ---
 
-## 🚀 Projects
+## 🌐 Web Development
 
-### 🔹 E-Waste Management System
-- ♻️ Focused on sustainable waste tracking & recycling
-- 📊 Designed system workflow for collection → segregation → disposal
-
-### 🔹 Personal Portfolio Website
-- 🌐 Built using **React / Next.js + Tailwind CSS**
-- ✨ Features: Project showcase, Resume download, Contact form
-
-### 🔹 Pixel n Plate (Café + Game Zone Platform)
-- 🍔 Full-stack web app (PHP + MySQL)
-- 🎮 Features:
-  - Interactive food menu
-  - Event booking system
-  - Feedback & rating system
-  - Contact & query handling
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php" />
+</p>
 
 ---
 
-## 📜 Certifications
-- 📊 Power BI Workshop (OfficeMaster)
-- 🤖 AI Tools & ChatGPT Workshop (be10x)
-- 🧠 Yuva AI for All – NASSCOM
-- 💼 MS Office with AI (Microsoft Expert)
+## 📊 Data Analytics
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel"/>
+</p>
 
 ---
 
+## 🗄 Database & Tools
 
-## 📫 Connect With Me
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,postman,vscode" />
+</p>
+
+---
+
+# 📂 Featured Projects
+
+## 📊 End-to-End Supply Chain Analytics
+
+**Tech Stack**
+
+- PostgreSQL
+- SQL
+- Python
+- Power BI
+- DAX
+
+### Highlights
+
+- Cleaned and analysed 180,000+ records
+- Created SQL business reports
+- Performed Exploratory Data Analysis (EDA)
+- Built 6 interactive Power BI dashboards
+- Generated business insights and recommendations
+
+---
+
+## 🤖 NIFTY Options Trading Algorithm
+
+### Technologies
+
+- Python
+- Dhan API
+- VWAP Strategy
+- WebSocket
+- Streamlit
+
+### Features
+
+- Paper Trading
+- VWAP Breakout Strategy
+- Live Market Data
+- Risk Management
+- Trading Dashboard
+
+---
+
+## ♻️ E-Waste Management System
+
+A sustainable platform focused on responsible electronic waste collection and recycling.
+
+---
+
+## 🍔 Pixel n Plate
+
+Restaurant & Game Zone Management Platform
+
+Features:
+
+- Food Ordering
+- Event Booking
+- Customer Feedback
+- Admin Dashboard
+
+---
+
+## 🌐 Portfolio Website
+
+Modern portfolio website built using React and Tailwind CSS.
+
+---
+
+# 📜 Certifications
+
+- 📊 Power BI Workshop
+- 🤖 AI Tools & ChatGPT Workshop
+- 🧠 NASSCOM Yuva AI for All
+- 💼 Microsoft Office with AI
+
+---
+
+# 🎯 Current Learning
+
+- Advanced SQL
+- Data Warehousing
+- Machine Learning
+- Streamlit
+- FastAPI
+- AI Automation
+
+---
+
+# 📫 Connect With Me
 
 <p align="center">
-  <a href="mailto:tirthpatel8267@gmail.com">📧 Email</a> |
-  <a href="https://www.linkedin.com/in/tirth-patel-4884b028b/">💼 LinkedIn</a> |
-  <a href="https://github.com/TirthPatel8267">🐙 GitHub</a>
+
+<a href="mailto:tirthpatel8267@gmail.com">
+📧 Email
+</a>
+
+|
+
+<a href="https://www.linkedin.com/in/tirth-patel-4884b028b/">
+💼 LinkedIn
+</a>
+
+|
+
+<a href="https://github.com/TirthPatel8267">
+🐙 GitHub
+</a>
+
 </p>
 
 ---
 
-⭐ *"Building impactful tech for real-world problems."*
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TirthPatel8267&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=TirthPatel8267&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirthPatel8267&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+<h3 align="center">
+
+⭐ "Building scalable software and transforming data into meaningful insights."
+
+</h3>
